@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://images4.imgbox.com/a9/3a/PldmYVBY_o.gif" width="600">
+  <img src="team.gif" width="600">
 </p>
 
 # Welcome
